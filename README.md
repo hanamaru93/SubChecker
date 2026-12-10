@@ -58,7 +58,7 @@ subfinder -version
 ## 📦 Instalação
 
 ```bash
-git clone https://github.com/seuusuario/SubChecker.git
+git clone https://github.com/hanamaru93/SubChecker.git
 cd SubChecker
 chmod +x subchecker
 ```
